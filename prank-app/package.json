@@ -1,0 +1,12 @@
+{
+  "name": "coo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "A WhatsApp prank bot with live takeover and a built-in phone simulator",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env server.ts",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
